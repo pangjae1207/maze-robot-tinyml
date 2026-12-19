@@ -73,3 +73,7 @@ python collect/collect_sensor_log.py   # 포트(PORT)는 파일 안에서 수정
 - 학습 데이터는 수업 미로 한 곳에서 수집했습니다. 다른 미로나 벽 재질에서는 다시 수집이 필요합니다.
 - 회전 각도, P제어 이득, 모터 속도는 이 로봇에 맞춰 손으로 조정한 값입니다.
 - 학습용 `sensor_dataset.npz`(시퀀스로 자른 데이터)는 저장소에 없습니다. 원본 CSV에서 다시 만들 수 있습니다.
+
+## 피드백
+
+보시고 의견이 있으면 [피드백 남기기](https://github.com/pangjae1207/maze-robot-tinyml/issues/new?template=feedback.yml)로 편하게 남겨 주세요. 좋았던 점, 아쉬운 점, 질문 모두 환영합니다.
