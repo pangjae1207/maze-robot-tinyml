@@ -5,7 +5,7 @@
 
 2025-2 임베디드시스템실험 기말 프로젝트 · 2인 팀 (1조)
 
-기간: 2025.11 ~ 2025.12 · 역할: (작성 필요) · 기술: Python, TensorFlow/Keras, TFLite Micro, Arduino
+기간: 2025.11 ~ 2025.12 · 기술: Python, TensorFlow/Keras, TFLite Micro, Arduino
 
 ![미로 탐색 로봇](docs/maze_robot.jpg)
 
